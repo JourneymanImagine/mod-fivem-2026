@@ -1,0 +1,5 @@
+# runtime pins for mod-fivem-2026 (st63-13fb22)
+click>=8,<9
+tomli; python_version < '3.11'
+rich
+# uzmx-b0b4
