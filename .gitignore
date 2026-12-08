@@ -1,0 +1,8 @@
+# st63-13fb22
+.venv/
+obj/
+*.egg-info/
+*.pyc
+*.out
+Thumbs.db
+# 5gsb-9166
