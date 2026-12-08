@@ -1,0 +1,15 @@
+{
+  "build": "st63-13fb22",
+  "stack": [
+    "python",
+    "bash",
+    "csharp"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 599,
+  "rev": "ecy9-bfcb"
+}
